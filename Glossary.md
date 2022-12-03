@@ -1,7 +1,7 @@
 * **Alert** (*noun*):
 * **Alert recipient**:
-* **Assign** (*verb*):
-* **Assignment** (*noun*):
+* **Assign** (*verb*): the act of associating a particular *resource* to a particular *incident*. The resource will, however, not be aware of this unless it has been *dispatched* (unless the resource itself has asked to be assigned to a specific incident).
+* **Assignment** (*noun*): the association of a particular *resource* to a particular *incident*. A resource can only have one assignment at a time.
 * **Dispatch** (*verb*):
 * **Dispatcher**:
 * **Dispatcher workstation**:
