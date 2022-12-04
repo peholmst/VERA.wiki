@@ -11,6 +11,7 @@ Because this is not a system intended to be used for real, the functional requir
 - A user of the mobile terminal shall be able to change the resource's state.
 - The mobile terminal shall show the resource status at all times.
 - The mobile terminal shall send its geographical location to the server with a configurable interval (say every 10 seconds) whenever its state requires live position updates.
+- Once installed, the mobile terminal shall not require any authentication of its users.
 
 # Dispatcher Workstation Requirements
 
