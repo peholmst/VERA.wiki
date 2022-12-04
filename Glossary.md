@@ -17,7 +17,7 @@
 * **Resource state**: the state of a *resource*, such as en route, on scene, available, at station, etc.
 * **Resource status**: the current *state*, *staffing*, *assignment* (if any) and *location* of a *resource*.
 * **Resource type**: the type of a *resource*, such as pumper, tanker, ambulance, command vehicle, vessel, etc.
-* **Run board**: an *alert recipient* that is installed in a *station*. When an *alert* is received, sound and light signals are emitted and the alert details are shown on screens (possibly also spoken out by a voice synthesiser).
+* **Runboard**: an *alert recipient* that is installed in a *station*. When an *alert* is received, sound and light signals are emitted and the alert details are shown on screens (possibly also spoken out by a voice synthesiser).
 * **SMS gateway**: an *alert recipient* that forwards the *alert* to a predefined list of phone numbers as an SMS. Each phone number list can be associated with one or more *resources* and whenever any of those resources are alerted, a message it sent. If multiple resources on the same list are alerted at the same time, only one message will be sent.
 * **SMTP gateway**: an *alert recipient* that forwards the *alert* to a predefined list of e-mail addresses as an e-mail. Each e-mail list can be associated with one or more *resources* and whenever any of those resources are alerted, a message is sent. If multiple resources on the same list are alerted at the same time, only one message will be sent.
 * **Station**: a fixed, physical location where *resources* are quartered when not out on an *assignment* or training exercise. A resource always has exactly one station at a time.
