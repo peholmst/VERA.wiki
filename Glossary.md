@@ -5,8 +5,8 @@
 * **Assignment priority**: the priority of an *assignment*, which is the same as the *incident priority* (A-D) with an added N-class for assignments that do not involve responding to an incident (such as preparedness transfers between stations). It is also possible for an assignment to have a lower priority than the incident priority, for example for replacement crews that do not have to respond with lights and sirens as there are already enough crews working at the scene.
 * **Assignment type**: the type of an *assignment*. This can be the same as the *incident type* if the assignment concerns responding to said incident, but also something else (like temporarily relocating to another station). The assignment type determines whether a resource is immediately available for another (higher priority) assignment or whether an assignment change has to be agreed with the commanding officer.
 * **Dispatch** (*verb*): the act of sending out an *alert* to one or more *resources*.
-* **Dispatcher**:
-* **Dispatcher workstation**:
+* **Dispatcher**: a person receiving emergency calls and *dispatching* *resources* using the *dispatcher workstation*.
+* **Dispatcher workstation**: a user interface used to track *resources*, *assignments* and *incidents* and *dispatch* resources.
 * **Incident**: an event at a particular geographical location that requires the response of the emergency services.
 * **Incident priority**: the priority of an *incident*, ranging from A (highest priority) to D (lowest priority).
 * **Incident type**: the type of an *incident*, such as structure fire, motor vehicle accident, trapped person, medical emergency, etc. Incident types consist of a code and a clear text description that includes information about what has happened and also the extent of the incident (there is a difference between a fire in a small shed and a fire in a large industrial hall even though they are both structure fires).
