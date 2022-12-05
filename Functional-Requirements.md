@@ -29,6 +29,7 @@ Because this is not a system intended to be used for real, the functional requir
 - The dispatcher shall be able to see and filter all ongoing incidents, resources and stations on a map.
 - The dispatcher shall be able to see and filter all ongoing incidents, assignments, resources and stations in grids.
 - The dispatcher shall be able to enter, update and remove bulletins on a bulletin board visible to all the other dispatchers.
+- The dispatcher shall have to authenticate personally before using the dispatcher workstation.
 
 # Runboard Requirements
 
@@ -46,6 +47,25 @@ Because this is not a system intended to be used for real, the functional requir
 
 # SMS Gateway Requirements
 
+To be defined
+
 # SMTP Gateway Requirements
 
+To be defined
+
 # Administration Requirements
+
+- It shall be possible to create, change, enable and disable alert recipients.
+  - A disabled alert recipient shall immediately stop receiving alerts.
+- It shall be possible to create, change, enable and disable dispatchers.
+  - A disabled dispatcher shall immediately be prevented from using the dispatcher workstation even if currently logged on.
+- It shall be possible to create, change, enable and disable stations.
+- It shall be possible to create, change, enable and disable resources.
+- It shall be possible to filter stations and resources based on which organisation they belong to.
+- The following reference data can be batch loaded into the system when changed:
+  - Incident types
+  - Assignment types
+  - Resource types
+  - Municipalities
+  - Addresses and named places
+  - Map tiles
