@@ -17,6 +17,7 @@ TO DO
 * Data shall be encrypted in transit and at rest.
 * Runboards and Mobile Terminals shall use client certificates when authenticating themselves.
 * Dispatchers shall use usernames and one-time passwords when authenticating themselves.
+* Dispatchers shall not be able to change OTP generators themselves.
 * There shall be an upper limit on the number of connections allowed.
 * It shall be possible to disconnect and disable active Runboards, Mobile Terminals and Dispatchers from a management user interface.
 * It shall not be possible for an alert recipient to listen for alerts addressed to other alert recipients.
