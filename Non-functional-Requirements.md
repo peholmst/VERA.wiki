@@ -2,8 +2,31 @@ Because this is not a system intended to be used for real, the non-functional re
 
 # Availability
 
-# Consistency
+* It shall be possible to deploy the system in a High Availability setup with hot failover for every single component.
+
+# Network Protocols
+
+* All connections to the outside world shall be either HTTP 1.1, HTTP 2.0 or Websocket so that they can be routed through a reverse proxy server (such as Nginx) if needed.
+
+# Consistency and Integrity
+
+TO DO
 
 # Security
 
+* Data shall be encrypted in transit and at rest.
+* Runboards and Mobile Terminals shall use client certificates when authenticating themselves.
+* Dispatchers shall use usernames and one-time passwords when authenticating themselves.
+* There shall be an upper limit on the number of connections allowed.
+* It shall be possible to disconnect and disable active Runboards, Mobile Terminals and Dispatchers from a management user interface.
+* It shall not be possible for an alert recipient to listen for alerts addressed to other alert recipients.
+* It shall be possible to gradually roll out new encryption keys and certificates without operational interruptions.
+* Everything that happens in the system must be logged and stored for a configurable amount of time.
+
 # Performance
+
+* The system shall be able to support 1000 simultaneous Runboard connections.
+* The system shall be able to support 3000 simultaneous Mobile Terminal connections.
+* The system shall be able to support 60 simultaneous Dispatcher Workstation connections.
+* The Dispatcher Workstations shall have an maximum average user interface response time of 300 ms.
+* It shall take no longer than 10 seconds for an alert to be delivered to at least one alert recipient per resource when dispatching 30 resources simultaneously.
