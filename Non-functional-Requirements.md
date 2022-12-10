@@ -1,8 +1,9 @@
-Because this is not a system intended to be used for real, the non-functional requirements are only described very briefly here. Also, many of them are very much overkill for the *actual intended use*.
+Because this is not a system intended to be used for real, the non-functional requirements are only described very briefly here. Also, many of them are very much overkill for the *actual intended use*. Some of them won't even be testable because of lacking hardware, but hey, shoot for the stars...
 
 # Availability
 
 * It shall be possible to deploy the system in a High Availability setup with hot failover for every single component.
+* It shall also be possible to deploy the system on a single server with no failover at all (*this is how it will actually be deployed*).
 
 # Network Protocols
 
@@ -15,7 +16,7 @@ TO DO
 # Security
 
 * Data shall be encrypted in transit and at rest.
-* Runboards and Mobile Terminals shall use client certificates when authenticating themselves.
+* Runboards and Mobile Terminals shall use client certificates or something similar when authenticating themselves. This shall also work when the servers are behind a reverse proxy.
 * Dispatchers shall use usernames and one-time passwords when authenticating themselves.
 * Dispatchers shall not be able to change OTP generators themselves.
 * There shall be an upper limit on the number of connections allowed.
