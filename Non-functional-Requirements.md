@@ -16,7 +16,7 @@ TO DO
 # Security
 
 * Data shall be encrypted in transit and at rest.
-* Runboards and Mobile Terminals shall use client certificates or something similar when authenticating themselves. This shall also work when the servers are behind a reverse proxy.
+* Runboards and Mobile Terminals shall use client certificates or bearer authentication when authenticating themselves. This shall also work when the servers are behind a reverse proxy.
 * Dispatchers shall use usernames and one-time passwords when authenticating themselves.
 * Dispatchers shall not be able to change OTP generators themselves.
 * There shall be an upper limit on the number of connections allowed.
