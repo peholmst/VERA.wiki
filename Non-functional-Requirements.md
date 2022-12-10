@@ -7,7 +7,7 @@ Because this is not a system intended to be used for real, the non-functional re
 
 # Network Protocols
 
-* All connections to the outside world shall be either HTTP 1.1, HTTP 2.0 or Websocket so that they can be routed through a reverse proxy server (such as Nginx) if needed.
+* All connections to the outside world shall be either HTTP 1.1, HTTP 2.0 or Websocket so that they can be routed through a reverse proxy server (such as Nginx) if needed. The reason for this is that it should be possible to run the entire system behind a NAT-router with port forwarding and dynamic DNS. A VPN connection or SSH tunnel might also do the trick, however it should be easy to set up not just on the server side but on the client side as well.
 
 # Consistency and Integrity
 
