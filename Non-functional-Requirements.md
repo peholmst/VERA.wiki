@@ -11,7 +11,8 @@ Because this is not a system intended to be used for real, the non-functional re
 
 # Consistency and Integrity
 
-TO DO
+* The general principle shall be "append only", with a purge of old data at some point (either removal or archiving). Exactly what data should be stored for how long shall be shall be specified in more detail later.
+* For data changes within a single module or application, immediate consistency shall be applied. For data propagation between modules or applications, eventual consistency is enough.
 
 # Security
 
@@ -23,7 +24,7 @@ TO DO
 * It shall be possible to disconnect and disable active Runboards, Mobile Terminals and Dispatchers from a management user interface.
 * It shall not be possible for an alert recipient to listen for alerts addressed to other alert recipients.
 * It shall be possible to gradually roll out new encryption keys and certificates without operational interruptions.
-* Everything that happens in the system must be logged and stored for a configurable amount of time.
+* Everything that happens in the system must be logged and stored for a configurable amount of time. It shall be possible to store the log file on a separate server, outside the reach of the server administrator.
 
 # Performance
 
