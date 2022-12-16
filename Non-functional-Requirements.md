@@ -5,9 +5,14 @@ Because this is not a system intended to be used for real, the non-functional re
 * It shall be possible to deploy the system in a High Availability setup with hot failover for every single component.
 * It shall also be possible to deploy the system on a single server with no failover at all (*this is how it will actually be deployed*).
 
-# Network Protocols
+# Operating Environment
 
-* All connections to the outside world shall be either HTTP 1.1, HTTP 2.0 or Websocket so that they can be routed through a reverse proxy server (such as Nginx) if needed. The reason for this is that it should be possible to run the entire system behind a NAT-router with port forwarding and dynamic DNS. A VPN connection or SSH tunnel might also do the trick, however it should be easy to set up not just on the server side but on the client side as well.
+* It shall be possible to run the entire system behind a NAT-router with port forwarding and dynamic DNS.
+* It shall be possible to run the entire system in the cloud.
+* The server applications shall run on Linux or FreeBSD (recent versions).
+* The mobile applications shall run on Android (recent versions).
+* The dispatcher workstation shall run on Windows, macOS and Linux (recent versions) if implemented as a native application.
+* The dispatcher workstation shall run on Edge, Chrome and FireFox (recent versions) if implemented as a web application.
 
 # Consistency and Integrity
 
@@ -25,6 +30,7 @@ Because this is not a system intended to be used for real, the non-functional re
 * It shall not be possible for an alert recipient to listen for alerts addressed to other alert recipients.
 * It shall be possible to gradually roll out new encryption keys and certificates without operational interruptions.
 * Everything that happens in the system must be logged and stored for a configurable amount of time. It shall be possible to store the log file on a separate server, outside the reach of the server administrator.
+* It shall be possible to protect the system against DDoS attacks.
 
 # Performance
 
