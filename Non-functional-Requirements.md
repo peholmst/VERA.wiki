@@ -13,6 +13,7 @@ Because this is not a system intended to be used for real, the non-functional re
 * The mobile applications shall run on Android (recent versions).
 * The dispatcher workstation shall run on Windows, macOS and Linux (recent versions) if implemented as a native application.
 * The dispatcher workstation shall run on Edge, Chrome and FireFox (recent versions) if implemented as a web application.
+* The server applications shall be memory efficient and fast so that they can run on cheap virtual servers on the cloud (when serving a handful or two of users).
 
 # Consistency and Integrity
 
