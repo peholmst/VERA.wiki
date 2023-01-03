@@ -24,24 +24,51 @@ VERA is built up from multiple containers, all of which can be replicated for hi
 
 ## Runboard
 
+* Runs on Raspberry PI with a [Raylib](https://www.raylib.com/) UI, implemented in either C++ or Rust.
+* Can interact with hardware peripherals through GPIO.
+* Uses [eSpeak](https://espeak.sourceforge.net/) *if possible* to read the alert details out loud in *Finnish*.
+* Communicates with the Runboard API Gateway through a secured gRPC connection.
+
 ## Mobile Terminal
+
+* Runs on Android, implemented in Kotlin.
+* Communicates with the Mobile Terminal API Gateway through a secured gRPC connection.
 
 ## Dispatcher Workstation
 
+* Runs on Windows, Linux and macOS with a [JavaFX](https://openjfx.io/) UI, implemented in Java.
+* Includes a GIS database with maps and address information downloaded from [NLS](https://www.maanmittauslaitos.fi/en).
+  * Does not need to cover the entire country, only the areas that are served by the VERA instance.
+  * *Consider*: a separate GIS service used by all workstations in the same Emergency Dispatch Center.
+
 ## Runboard API Gateway
+
+* TODO
 
 ## Mobile Terminal API Gateway
 
+* TODO
+
 ## Dispatcher Workstation API Gateway
+
+* TODO
 
 ## SMTP Gateway
 
+* TODO
+
 ## Message Broker
+
+* TODO
 
 ## SMS Gateway
 
+* TODO
+
 ## VERA Database
+
+* TODO
 
 ## VERA Server
 
-
+* TODO
