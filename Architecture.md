@@ -40,18 +40,28 @@ VERA is built up from multiple containers, all of which can be replicated for hi
 * Includes a GIS database with maps and address information downloaded from [NLS](https://www.maanmittauslaitos.fi/en).
   * Does not need to cover the entire country, only the areas that are served by the VERA instance.
   * *Consider*: a separate GIS service used by all workstations in the same Emergency Dispatch Center.
+* Communicates with the Dispatcher Workstation API Gateway through a secured gRPC connection.
 
 ## Runboard API Gateway
 
-* TODO
+* Runs on Linux, implemented in C++ to be as fast as possible.
+* Runs inside a DMZ, with a secured gRPC endpoint accessible from the Internet.
+* Forwards messages to and from the Message Broker.
+* Can be replicated as many times as needed for both availability and scalability, using either server side or client side load balancing.
 
 ## Mobile Terminal API Gateway
 
-* TODO
+* Runs on Linux, implemented in C++ to be as fast as possible.
+* Runs inside a DMZ, with a secured gRPC endpoint accessible from the Internet.
+* Forwards messages to and from the Message Broker.
+* Can be replicated as many times as needed for both availability and scalability, using either server side or client side load balancing.
 
 ## Dispatcher Workstation API Gateway
 
-* TODO
+* Runs on Linux, implemented in C++ to be as fast as possible.
+* Runs inside a DMZ, with a secured gRPC endpoint accessible from the Internet.
+* Forwards messages to and from the Message Broker.
+* Can be replicated as many times as needed for both availability and scalability, using either server side or client side load balancing.
 
 ## SMTP Gateway
 
@@ -59,7 +69,8 @@ VERA is built up from multiple containers, all of which can be replicated for hi
 
 ## Message Broker
 
-* TODO
+* A RabbitMQ instance or high-availability cluster, runs on Linux.
+* Responsible for passing messages between all containers except the ones connecting from the Internet.
 
 ## SMS Gateway
 
@@ -67,7 +78,8 @@ VERA is built up from multiple containers, all of which can be replicated for hi
 
 ## VERA Database
 
-* TODO
+* A PostgreSQL instance or high-availability cluster, runs on Linux.
+* Stores all the data in the entire system.
 
 ## VERA Server
 
