@@ -24,7 +24,7 @@ VERA is built up from multiple containers, all of which can be replicated for hi
 
 ## Runboard
 
-* Runs on Raspberry PI with a [Raylib](https://www.raylib.com/) UI, implemented in either C++ or Rust.
+* Runs on Raspberry PI with a [Raylib](https://www.raylib.com/) UI, implemented in either C++, Go or Rust.
 * Can interact with hardware peripherals through GPIO.
 * Uses [eSpeak](https://espeak.sourceforge.net/) *if possible* to read the alert details out loud in *Finnish*.
 * Communicates with the Runboard API Gateway through a secured gRPC connection.
@@ -44,21 +44,24 @@ VERA is built up from multiple containers, all of which can be replicated for hi
 
 ## Runboard API Gateway
 
-* Runs on Linux, implemented in C++ to be as fast as possible.
+* Runs on Linux, implemented in C++ or Go to be as fast as possible.
+  * Rust would be an option if it had better gRPC support.
 * Runs inside a DMZ, with a secured gRPC endpoint accessible from the Internet.
 * Forwards messages to and from the Message Broker.
 * Can be replicated as many times as needed for both availability and scalability, using either server side or client side load balancing.
 
 ## Mobile Terminal API Gateway
 
-* Runs on Linux, implemented in C++ to be as fast as possible.
+* Runs on Linux, implemented in C++ or Go to be as fast as possible.
+  * Rust would be an option if it had better gRPC support.
 * Runs inside a DMZ, with a secured gRPC endpoint accessible from the Internet.
 * Forwards messages to and from the Message Broker.
 * Can be replicated as many times as needed for both availability and scalability, using either server side or client side load balancing.
 
 ## Dispatcher Workstation API Gateway
 
-* Runs on Linux, implemented in C++ to be as fast as possible.
+* Runs on Linux, implemented in C++ or Go to be as fast as possible.
+  * Rust would be an option if it had better gRPC support.
 * Runs inside a DMZ, with a secured gRPC endpoint accessible from the Internet.
 * Forwards messages to and from the Message Broker.
 * Can be replicated as many times as needed for both availability and scalability, using either server side or client side load balancing.
