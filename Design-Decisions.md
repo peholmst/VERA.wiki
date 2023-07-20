@@ -1,0 +1,1 @@
+This page contains the design decisions of VERA.
